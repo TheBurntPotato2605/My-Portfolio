@@ -16,6 +16,8 @@ A team capstone combining an empirical ML study with a working static APK-screen
 
 [Public benchmark code and evaluation](https://github.com/TheBurntPotato2605/static_android_malware_detection_using_permission_and_api_based_features)
 
+[Application implementation-source snapshot](https://github.com/TheBurntPotato2605/DroidShield-Application) — backend, static extraction, worker, inference loader and synthetic component tests; model and runtime artifacts excluded.
+
 ### [LAMDA — Fixed-score benchmark audit](https://github.com/TheBurntPotato2605/c1r-lamda-fixed-score-audit)
 
 *Exact Feature-Vector Overlap and Measured Temporal Degradation: A Fixed-Score Audit of the LAMDA Android Malware Benchmark* — first author, manuscript prepared for ICCIES 2027 (not a published paper).

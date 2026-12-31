@@ -52,6 +52,8 @@ Source: team capstone report, Appendix D, Table D.3. XGBoost was within 0.002 AP
 
 The prototype was demonstrated in a local research environment. The underlying APKs, per-sample records, model artifacts, screenshots, backend credentials, private source archive and datasets are not distributed here. This is a documented case study, not a live upload service.
 
+[Application implementation-source snapshot](https://github.com/TheBurntPotato2605/DroidShield-Application) contains selected backend, extractor, inference and worker source for inspection plus synthetic component checks. It is not the complete private deployment package; no model or dataset is distributed.
+
 ## Scientific benchmark
 
 The separate team benchmark used 296,807 fitting records and assessed permission, API, combined and full static representations with chronological development and evaluation cohorts. Adding APIs to permissions increased mean average precision by 0.159 across five model families on the primary 2018 cohort.
@@ -64,6 +66,6 @@ The [public reproducibility repository](https://github.com/TheBurntPotato2605/st
 - A benign verdict does not guarantee an app is safe.
 - SHAP describes model arithmetic and reliance on features, not actual Android behavior.
 - Engineering integration and synthetic-fixture observations do not constitute malware-detection accuracy on real APK collections.
-- Application source remains private pending a separate rights, confidentiality, dependency and release review.
+- The complete application deployment package remains private; the linked implementation-source snapshot excludes model, data, runtime resources and frontend code.
 
 [Back to portfolio](../README.md) · [Scientific benchmark repository](https://github.com/TheBurntPotato2605/static_android_malware_detection_using_permission_and_api_based_features)
